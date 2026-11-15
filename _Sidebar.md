@@ -6,6 +6,7 @@
 - [Connecting USB adapters](Connecting-USB-adapters)
 - [Configuration](Configuration)
 - [Updating](Updating)
+- [Android app](Android-app)
 
 **Using it**
 - [Using the UI](Using-the-UI)
